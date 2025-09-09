@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <RootNamespace>MedSync.Api</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MedSync.Common\MedSync.Common.csproj" />
+    <ProjectReference Include="..\MedSync.Data\MedSync.Data.csproj" />
+  </ItemGroup>
+</Project>
